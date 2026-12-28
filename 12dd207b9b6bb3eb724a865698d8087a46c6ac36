@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa50fd6c_8e4ddbdc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14048
+      },
+      "writtenOn": "2026-12-28T20:52:44Z",
+      "side": 1,
+      "message": "I recall trying this before and it didn\u0027t work right on my qcom handhelds. I will try this and see though, when I have time to run a build.",
+      "revId": "12dd207b9b6bb3eb724a865698d8087a46c6ac36",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
